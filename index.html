@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="NAVINA — a local recycling and drop-off guide. Learn what goes where and find nearby facilities.">
+  <title>NAVINA — Local Recycling &amp; Drop-Off Guide</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-icon" aria-hidden="true">♻</span>
+        <span><strong>NAVINA</strong><small>Renewed Purpose</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Main">
+        <a href="#materials">Materials</a>
+        <a href="#facilities">Facilities</a>
+        <a href="#faq">FAQ</a>
+        <a class="nav-admin" href="login.html">Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <section class="hero">
+      <video class="hero-video" autoplay muted loop playsinline preload="auto" aria-hidden="true">
+        <source src="assets/hero.mp4" type="video/mp4">
+      </video>
+      <div class="container">
+        <span class="eyebrow">🌿 NAVINA • Renewed Purpose. Smarter Local Recycling &amp; Drop-Off Guide</span>
+        <h1>Not sure where it goes?<br>Check before you toss.</h1>
+        <p class="lead">A simple civic guide to sorting household waste correctly and locating the nearest recycling, compost and e-waste facilities.</p>
+
+        <form class="search" action="#materials" role="search">
+          <input type="search" name="q" list="items" placeholder="Search an item, e.g. pizza box" aria-label="Search for an item">
+          <datalist id="items">
+            <option value="Plastic bottle"><option value="Plastic bag"><option value="Cardboard">
+            <option value="Glass jar"><option value="Battery"><option value="Food scraps">
+          </datalist>
+          <button class="btn" type="submit">Browse items</button>
+        </form>
+
+        <p class="quick-links">
+          <span>Popular:</span>
+          <a href="#materials">Bottles</a>
+          <a href="#materials">Batteries</a>
+          <a href="#materials">Pizza boxes</a>
+          <a href="#materials">Food scraps</a>
+        </p>
+
+        <ul class="legend" aria-label="Colour key">
+          <li data-type="recycle">Recycle</li>
+          <li data-type="compost">Compost</li>
+          <li data-type="dropoff">Drop-off</li>
+          <li data-type="trash">Trash</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="materials">
+      <div class="container filter">
+        <div class="section-head">
+          <h2>Material Disposal &amp; Prep Guide</h2>
+          <p>Pick a material type to see how to prepare it and where it belongs.</p>
+        </div>
+        <div class="tabs" role="radiogroup" aria-label="Filter materials">
+          <label><input type="radio" name="mat" value="all" checked>All</label>
+          <label><input type="radio" name="mat" value="plastics">Plastics</label>
+          <label><input type="radio" name="mat" value="paper">Paper</label>
+          <label><input type="radio" name="mat" value="glassmetal">Glass & Metal</label>
+          <label><input type="radio" name="mat" value="ewaste">E-waste</label>
+          <label><input type="radio" name="mat" value="organics">Organics</label>
+        </div>
+        <div class="grid">
+        <article class="card" data-cat="plastics" data-type="recycle">
+          <div class="card-banner"><span>♻ Recycle</span><label class="save"><input type="checkbox"><span></span>Save</label></div>
+          <div class="card-body">
+            <p class="meta">Plastics · Curbside</p>
+            <h3>Plastic Bottles & Jugs</h3>
+            <p class="muted small">Also called: water bottles, milk jugs, detergent bottles</p>
+            <div>
+              <h4>How to prep</h4>
+              <ul class="checks">
+              <li>Empty and give a quick rinse</li>
+              <li>Leave the cap on</li>
+              <li>Flatten if you can</li>
+              </ul>
+            </div>
+            <p class="warn"><strong>Common mistake:</strong> Bottles with food residue can spoil a whole bin.</p>
+          </div>
+          <a class="card-cta" href="#facilities">Find a drop-off →</a>
+        </article>
+        <article class="card" data-cat="plastics" data-type="dropoff">
+          <div class="card-banner"><span>📍 Drop-off</span><label class="save"><input type="checkbox"><span></span>Save</label></div>
+          <div class="card-body">
+            <p class="meta">Plastics · Store drop-off</p>
+            <h3>Plastic Bags & Film</h3>
+            <p class="muted small">Also called: grocery bags, bread bags, bubble wrap</p>
+            <div>
+              <h4>How to prep</h4>
+              <ul class="checks">
+              <li>Keep bags clean and dry</li>
+              <li>Bundle them inside one bag</li>
+              <li>Take to a store collection bin</li>
+              </ul>
+            </div>
+            <p class="warn"><strong>Common mistake:</strong> Never put loose bags in the curbside bin — they jam sorting machinery.</p>
+          </div>
+          <a class="card-cta" href="#facilities">Find a drop-off →</a>
+        </article>
+        <article class="card" data-cat="paper" data-type="recycle">
+          <div class="card-banner"><span>♻ Recycle</span><label class="save"><input type="checkbox"><span></span>Save</label></div>
+          <div class="card-body">
+            <p class="meta">Paper · Curbside</p>
+            <h3>Cardboard & Paper</h3>
+            <p class="muted small">Also called: boxes, newspapers, office paper</p>
+            <div>
+              <h4>How to prep</h4>
+              <ul class="checks">
+              <li>Remove tape and labels</li>
+              <li>Flatten boxes</li>
+              <li>Keep it dry</li>
+              </ul>
+            </div>
+            <p class="warn"><strong>Common mistake:</strong> Wet or shredded-to-dust paper is too short-fibred to recycle.</p>
+          </div>
+          <a class="card-cta" href="#facilities">Find a drop-off →</a>
+        </article>
+        <article class="card" data-cat="paper" data-type="compost">
+          <div class="card-banner"><span>🌱 Compost</span><label class="save"><input type="checkbox"><span></span>Save</label></div>
+          <div class="card-body">
+            <p class="meta">Paper · Food-soiled</p>
+            <h3>Greasy Pizza Boxes</h3>
+            <p class="muted small">Also called: takeaway boxes, soiled napkins</p>
+            <div>
+              <h4>How to prep</h4>
+              <ul class="checks">
+              <li>Tear off any clean lid for recycling</li>
+              <li>Compost the greasy part</li>
+              <li>Remove leftover food</li>
+              </ul>
+            </div>
+            <p class="warn"><strong>Common mistake:</strong> Grease soaks into fibres, so the greasy part can't go with clean paper.</p>
+          </div>
+          <a class="card-cta" href="#facilities">Find a drop-off →</a>
+        </article>
+        <article class="card" data-cat="glassmetal" data-type="recycle">
+          <div class="card-banner"><span>♻ Recycle</span><label class="save"><input type="checkbox"><span></span>Save</label></div>
+          <div class="card-body">
+            <p class="meta">Glass & Metal · Curbside</p>
+            <h3>Glass Jars & Metal Cans</h3>
+            <p class="muted small">Also called: tins, jam jars, aluminium cans</p>
+            <div>
+              <h4>How to prep</h4>
+              <ul class="checks">
+              <li>Empty and rinse</li>
+              <li>Labels can stay on</li>
+              <li>Lids back on cans</li>
+              </ul>
+            </div>
+            <p class="warn"><strong>Common mistake:</strong> Broken glass and ceramics are not the same as bottles and jars.</p>
+          </div>
+          <a class="card-cta" href="#facilities">Find a drop-off →</a>
+        </article>
+        <article class="card" data-cat="glassmetal" data-type="trash">
+          <div class="card-banner"><span>🗑 Trash</span><label class="save"><input type="checkbox"><span></span>Save</label></div>
+          <div class="card-body">
+            <p class="meta">Glass · Not recyclable</p>
+            <h3>Broken Mirrors & Ceramics</h3>
+            <p class="muted small">Also called: plates, mugs, drinking glasses</p>
+            <div>
+              <h4>How to prep</h4>
+              <ul class="checks">
+              <li>Wrap sharp pieces in paper</li>
+              <li>Place in a sturdy bag</li>
+              <li>Label it for collectors</li>
+              </ul>
+            </div>
+            <p class="warn"><strong>Common mistake:</strong> Different melting points contaminate a glass batch.</p>
+          </div>
+          <a class="card-cta" href="#facilities">Find a drop-off →</a>
+        </article>
+        <article class="card" data-cat="ewaste" data-type="dropoff">
+          <div class="card-banner"><span>📍 Drop-off</span><label class="save"><input type="checkbox"><span></span>Save</label></div>
+          <div class="card-body">
+            <p class="meta">E-waste · Special collection</p>
+            <h3>Phones, Laptops & Batteries</h3>
+            <p class="muted small">Also called: chargers, old devices, cables</p>
+            <div>
+              <h4>How to prep</h4>
+              <ul class="checks">
+              <li>Wipe personal data</li>
+              <li>Tape battery terminals</li>
+              <li>Bring to a certified e-waste site</li>
+              </ul>
+            </div>
+            <p class="warn"><strong>Common mistake:</strong> Lithium batteries in household bins can start fires.</p>
+          </div>
+          <a class="card-cta" href="#facilities">Find a drop-off →</a>
+        </article>
+        <article class="card" data-cat="organics" data-type="compost">
+          <div class="card-banner"><span>🌱 Compost</span><label class="save"><input type="checkbox"><span></span>Save</label></div>
+          <div class="card-body">
+            <p class="meta">Organics · Compost bin</p>
+            <h3>Food Scraps & Garden Waste</h3>
+            <p class="muted small">Also called: peels, coffee grounds, leaves</p>
+            <div>
+              <h4>How to prep</h4>
+              <ul class="checks">
+              <li>Collect in a lined caddy</li>
+              <li>Remove stickers from fruit</li>
+              <li>Keep plastic out</li>
+              </ul>
+            </div>
+            <p class="warn"><strong>Common mistake:</strong> "Compostable" plastics usually need industrial composting.</p>
+          </div>
+          <a class="card-cta" href="#facilities">Find a drop-off →</a>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="facilities">
+      <div class="container filter">
+        <div class="section-head">
+          <h2>Drop-off facilities</h2>
+          <p>Hours, fees and what each site accepts.</p>
+        </div>
+        <div class="tabs" role="radiogroup" aria-label="Filter facilities">
+          <label><input type="radio" name="fac" value="all" checked>All</label>
+          <label><input type="radio" name="fac" value="general">General</label>
+          <label><input type="radio" name="fac" value="ewaste">E-waste</label>
+          <label><input type="radio" name="fac" value="hazardous">Hazardous</label>
+        </div>
+        <div class="facility-layout">
+          <div class="facility-list">
+          <article class="facility" data-cat="general">
+            <header>
+              <div><span class="pill open">Open now</span> <span class="pill free">Free</span></div>
+              <span class="distance">1.2 km</span>
+            </header>
+            <h3>Greenfield Recycling Center</h3>
+            <p>📍 12 Green Lane</p>
+            <p>🕒 Mon–Sat · 8:00–18:00</p>
+            <ul class="chips"><li>Plastics</li><li>Paper</li><li>Glass</li><li>Metal</li></ul>
+            <div class="actions">
+              <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Greenfield%20Recycling%20Center" target="_blank" rel="noopener">Directions</a>
+              <a class="btn outline" href="mailto:hello@navina.example?subject=Update%20for%20Greenfield%20Recycling%20Center">Report a change</a>
+            </div>
+          </article>
+          <article class="facility" data-cat="general">
+            <header>
+              <div><span class="pill open">Open now</span> <span class="pill free">Free</span></div>
+              <span class="distance">2.4 km</span>
+            </header>
+            <h3>Community Compost Yard</h3>
+            <p>📍 4 Orchard Road</p>
+            <p>🕒 Daily · 7:00–17:00</p>
+            <ul class="chips"><li>Food scraps</li><li>Garden waste</li></ul>
+            <div class="actions">
+              <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Community%20Compost%20Yard" target="_blank" rel="noopener">Directions</a>
+              <a class="btn outline" href="mailto:hello@navina.example?subject=Update%20for%20Community%20Compost%20Yard">Report a change</a>
+            </div>
+          </article>
+          <article class="facility" data-cat="ewaste">
+            <header>
+              <div><span class="pill open">Open now</span> <span class="pill fee">Small fee</span></div>
+              <span class="distance">3.1 km</span>
+            </header>
+            <h3>Tech Renewal Hub</h3>
+            <p>📍 88 Market Street</p>
+            <p>🕒 Tue–Sun · 10:00–19:00</p>
+            <ul class="chips"><li>Phones</li><li>Laptops</li><li>Cables</li></ul>
+            <div class="actions">
+              <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Tech%20Renewal%20Hub" target="_blank" rel="noopener">Directions</a>
+              <a class="btn outline" href="mailto:hello@navina.example?subject=Update%20for%20Tech%20Renewal%20Hub">Report a change</a>
+            </div>
+          </article>
+          <article class="facility" data-cat="hazardous">
+            <header>
+              <div><span class="pill closed">Closed now</span> <span class="pill free">Free</span></div>
+              <span class="distance">5.6 km</span>
+            </header>
+            <h3>Municipal Hazardous Waste Depot</h3>
+            <p>📍 1 Depot Way</p>
+            <p>🕒 Sat only · 9:00–14:00</p>
+            <ul class="chips"><li>Batteries</li><li>Paint</li><li>Bulbs</li></ul>
+            <div class="actions">
+              <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Municipal%20Hazardous%20Waste%20Depot" target="_blank" rel="noopener">Directions</a>
+              <a class="btn outline" href="mailto:hello@navina.example?subject=Update%20for%20Municipal%20Hazardous%20Waste%20Depot">Report a change</a>
+            </div>
+          </article>
+          </div>
+          <aside class="map-panel">
+            <header><h3>Map</h3><a href="https://www.google.com/maps/search/?api=1&amp;query=recycling+center+near+me" target="_blank" rel="noopener">Open in Google Maps ↗</a></header>
+            <iframe title="Google Map of recycling centers" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen src="https://www.google.com/maps?q=recycling+center+near+me&amp;output=embed"></iframe>
+            <p class="muted small">Tap “Directions” on any listing to open it in Google Maps.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container filter">
+        <div class="section-head">
+          <h2>Frequently asked questions</h2>
+          <p>Quick answers to common sorting questions.</p>
+        </div>
+        <div class="topic-bar">
+          <p class="eyebrow">Browse by topic</p>
+          <div class="tabs" role="radiogroup" aria-label="Filter questions">
+          <label><input type="radio" name="faq" value="all" checked>All</label>
+          <label><input type="radio" name="faq" value="plastics">Plastics</label>
+          <label><input type="radio" name="faq" value="prep">Prep</label>
+          <label><input type="radio" name="faq" value="ewaste">E-waste</label>
+          <label><input type="radio" name="faq" value="dropoff">Drop-off</label>
+          </div>
+        </div>
+        <div class="faq-list">
+        <details class="faq-item" data-cat="plastics">
+          <summary><span class="faq-tag">Plastics</span>Do plastic numbers matter?</summary>
+          <p>Check your local list, but bottles and jugs (#1 and #2) are accepted almost everywhere. Soft films and bags usually go to store drop-off instead.</p>
+        </details>
+        <details class="faq-item" data-cat="prep">
+          <summary><span class="faq-tag">Prep</span>Do I need to wash everything?</summary>
+          <p>A quick rinse is enough. Items should be free of food, not spotless.</p>
+        </details>
+        <details class="faq-item" data-cat="prep dropoff">
+          <summary><span class="faq-tag">Prep</span>Should I bag my recyclables?</summary>
+          <p>No. Place items loose in the bin unless a drop-off site asks you to bundle them.</p>
+        </details>
+        <details class="faq-item" data-cat="ewaste">
+          <summary><span class="faq-tag">E-waste</span>Where do old batteries go?</summary>
+          <p>Never in household bins. Tape the terminals and take them to an e-waste or hazardous waste site.</p>
+        </details>
+        <details class="faq-item" data-cat="ewaste dropoff">
+          <summary><span class="faq-tag">E-waste</span>Is my personal data safe on old devices?</summary>
+          <p>Back up and factory-reset first. Certified e-waste sites also wipe or destroy storage.</p>
+        </details>
+        <details class="faq-item" data-cat="dropoff">
+          <summary><span class="faq-tag">Drop-off</span>Do I need an appointment?</summary>
+          <p>Most sites are walk-in. Check each listing's hours, since some open only on certain days.</p>
+        </details>
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>🌿 NAVINA</strong>
+        <span>Renewed Purpose. Smarter local recycling.</span>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="#materials">Materials</a>
+        <a href="#facilities">Facilities</a>
+        <a href="#faq">FAQ</a>
+        <a href="#top">Back to top ↑</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>

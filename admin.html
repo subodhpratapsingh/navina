@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Admin — NAVINA</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-icon" aria-hidden="true">♻</span>
+        <span><strong>NAVINA</strong><small>Renewed Purpose</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Main">
+        <a href="index.html#materials">Materials</a>
+        <a href="index.html#facilities">Facilities</a>
+        <a href="index.html#faq">FAQ</a>
+        <a class="nav-admin" href="login.html">Log out</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section alt" id="admin">
+      <div class="container">
+        <div class="section-head">
+          <h2>Admin preview</h2>
+          <p>A mockup of how staff could add or update listings. Demo only — nothing is saved.</p>
+        </div>
+        <div class="admin-grid">
+          <div class="panel">
+            <h3>Add a facility</h3>
+            <p class="muted small">Pure HTML form, no scripts.</p>
+            <form class="form" action="#admin">
+              <label>Facility name <input name="name" required></label>
+              <label>Address <input name="address" required></label>
+              <div class="form-row">
+                <label>Type
+                  <select name="type"><option>General</option><option>E-waste</option><option>Hazardous</option></select>
+                </label>
+                <label>Fee
+                  <select name="fee"><option>Free</option><option>Small fee</option></select>
+                </label>
+              </div>
+              <button class="btn" type="submit">Save facility</button>
+            </form>
+          </div>
+          <div class="panel">
+            <h3>Add a material rule</h3>
+            <p class="muted small">Describe how an item should be sorted.</p>
+            <form class="form" action="#admin">
+              <div class="form-row">
+                <label>Item name <input name="item" required></label>
+                <label>Disposal
+                  <select name="disposal"><option>Recycle</option><option>Compost</option><option>Drop-off</option><option>Trash</option></select>
+                </label>
+              </div>
+              <label>Prep steps <textarea name="prep" rows="3"></textarea></label>
+              <label>Common mistake <textarea name="mistake" rows="2"></textarea></label>
+              <button class="btn" type="submit">Save material</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>🌿 NAVINA</strong>
+        <span>Renewed Purpose. Smarter local recycling.</span>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="index.html#materials">Materials</a>
+        <a href="index.html#facilities">Facilities</a>
+        <a href="index.html#faq">FAQ</a>
+        <a href="index.html#top">Back to top ↑</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>
